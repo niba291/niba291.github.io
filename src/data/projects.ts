@@ -4,7 +4,7 @@ export const projects: Project[] = [
     {
         title           : "GANCHITOS BURGES",
         description     : "Landing page para hamburguesería en Peralillo con diseño moderno, carta de hamburguesas y carrito de compra que envía el pedido directo por WhatsApp.",
-        live            : "https://ganchitos.nibachavez291.workers.dev/",
+        live            : "https://ganchitosburger.cl/",
         img             : "/projects/ganchitos.webp",
         tags            : ["ASTRO", "TAILWINDSCSS"]
     },
