@@ -2,6 +2,20 @@ import type { Project } from "@/types";
 
 export const projects: Project[] = [
     {
+        title           : "MINI HOMELAB CONTROL",
+        description     : "Plataforma self-hosted para administrar archivos y terminal desde el navegador. Backend en Rust y frontend Next.js, con acceso web y consola en Linux y Android/Termux, miniaturas, visor de PDF y streaming de archivos.",
+        github          : "https://github.com/niba291/mini-homelab-control",
+        img             : "/projects/homelab-control.svg",
+        tags            : ["RUST", "NEXT.JS", "TYPESCRIPT", "TERMUX", "HOMELAB"]
+    },
+    {
+        title           : "SELF-HOSTING MEDIA",
+        description     : "Biblioteca multimedia self-hosted para series, películas y videos cortos. Backend en Rust/Axum con streaming por Range, SQLite y miniaturas con ffmpeg; app móvil en Expo/React Native con reproductor, favoritos y progreso.",
+        github          : "https://github.com/niba291/self-hosting-media",
+        img             : "/projects/self-hosting-media.svg",
+        tags            : ["RUST", "AXUM", "EXPO", "REACT NATIVE", "SQLITE", "FFMPEG"]
+    },
+    {
         title           : "GANCHITOS BURGES",
         description     : "Landing page para hamburguesería en Peralillo con diseño moderno, carta de hamburguesas y carrito de compra que envía el pedido directo por WhatsApp.",
         live            : "https://ganchitosburger.cl/",

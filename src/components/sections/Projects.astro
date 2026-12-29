@@ -60,10 +60,12 @@ const sectionId = "projects";
                                     Código
                                 </Button>
                             )}
-                            <Button href={project.live} target="_blank" rel="noopener noreferrer" size="sm" class="flex-1">
-                                <Icon name="solar:arrow-up-bold"/>
-                                Demo
-                            </Button>
+                            {project.live && (
+                                <Button href={project.live} target="_blank" rel="noopener noreferrer" size="sm" class="flex-1">
+                                    <Icon name="solar:arrow-up-bold"/>
+                                    Demo
+                                </Button>
+                            )}
                         </div>
                     </div>
                 </Card>

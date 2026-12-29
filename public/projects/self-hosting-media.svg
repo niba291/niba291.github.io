@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Self-Hosting Media">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#240d09"/>
+      <stop offset="0.55" stop-color="#34150f"/>
+      <stop offset="1" stop-color="#140705"/>
+    </linearGradient>
+    <linearGradient id="amber" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f1c28b"/>
+      <stop offset="1" stop-color="#d39858"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#85431e"/>
+      <stop offset="1" stop-color="#2a100b"/>
+    </linearGradient>
+    <linearGradient id="poster1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#d39858"/>
+      <stop offset="1" stop-color="#85431e"/>
+    </linearGradient>
+    <linearGradient id="poster2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eaceaa"/>
+      <stop offset="1" stop-color="#b1793d"/>
+    </linearGradient>
+    <linearGradient id="poster3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5c2a1c"/>
+      <stop offset="1" stop-color="#1c0b08"/>
+    </linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" fill="none" stroke="#eaceaa" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="0.2" cy="0.15" r="0.6">
+      <stop offset="0" stop-color="#d39858" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#d39858" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="675" fill="url(#grid)"/>
+  <rect width="1200" height="675" fill="url(#glow)"/>
+
+  <g transform="translate(64 62)">
+    <rect x="0" y="0" width="38" height="8" rx="4" fill="#d39858"/>
+    <rect x="46" y="0" width="20" height="8" rx="4" fill="#85431e"/>
+    <text x="0" y="56" font-family="ui-sans-serif, system-ui, sans-serif" font-size="46" font-weight="800" fill="#eaceaa" letter-spacing="-1">SELF-HOSTING</text>
+    <text x="0" y="104" font-family="ui-sans-serif, system-ui, sans-serif" font-size="46" font-weight="800" fill="url(#amber)" letter-spacing="-1">MEDIA</text>
+    <text x="0" y="140" font-family="ui-monospace, SFMono-Regular, monospace" font-size="16" fill="#eaceaa" fill-opacity="0.65" letter-spacing="3">PERSONAL STREAMING LIBRARY · RUST + EXPO</text>
+  </g>
+
+  <g transform="translate(64 238)">
+    <rect x="0" y="0" width="690" height="345" rx="24" fill="url(#screen)" stroke="#eaceaa" stroke-opacity="0.2" stroke-width="2"/>
+    <rect x="26" y="44" width="638" height="228" rx="16" fill="#1c0b08"/>
+    <circle cx="345" cy="140" r="46" fill="#d39858"/>
+    <path d="M332 118l38 22-38 22z" fill="#2a100b"/>
+    <path d="M26 272c110-118 194-118 304-32 88 68 196 48 334-64v96H26z" fill="url(#amber)" fill-opacity="0.28"/>
+    <circle cx="583" cy="98" r="26" fill="#eaceaa" fill-opacity="0.25"/>
+
+    <rect x="26" y="296" width="638" height="6" rx="3" fill="#eaceaa" fill-opacity="0.15"/>
+    <rect x="26" y="296" width="404" height="6" rx="3" fill="#d39858"/>
+
+    <g>
+      <rect x="26" y="318" width="118" height="4" rx="2" fill="#eaceaa" fill-opacity="0.2"/>
+      <rect x="152" y="318" width="118" height="4" rx="2" fill="#d39858" fill-opacity="0.8"/>
+      <rect x="278" y="318" width="118" height="4" rx="2" fill="#eaceaa" fill-opacity="0.2"/>
+    </g>
+
+    <g transform="translate(26 0)">
+      <rect x="0" y="0" width="126" height="16" rx="8" fill="#eaceaa" fill-opacity="0.12"/>
+    </g>
+    <g transform="translate(552 0)">
+      <circle cx="10" cy="8" r="6" fill="#d39858"/>
+      <rect x="26" y="2" width="76" height="12" rx="6" fill="#eaceaa" fill-opacity="0.2"/>
+    </g>
+  </g>
+
+  <g transform="translate(64 602)">
+    <g>
+      <rect x="0" y="0" width="150" height="12" rx="6" fill="#eaceaa" fill-opacity="0.15"/>
+      <rect x="166" y="0" width="150" height="12" rx="6" fill="#d39858" fill-opacity="0.7"/>
+      <rect x="332" y="0" width="150" height="12" rx="6" fill="#eaceaa" fill-opacity="0.15"/>
+      <rect x="498" y="0" width="150" height="12" rx="6" fill="#eaceaa" fill-opacity="0.15"/>
+    </g>
+  </g>
+
+  <g transform="translate(786 164)">
+    <rect x="0" y="0" width="220" height="390" rx="34" fill="#190907" stroke="#eaceaa" stroke-opacity="0.25" stroke-width="3"/>
+    <rect x="16" y="26" width="188" height="306" rx="20" fill="url(#screen)"/>
+    <rect x="28" y="38" width="164" height="118" rx="12" fill="#1c0b08"/>
+    <circle cx="110" cy="97" r="26" fill="#d39858"/>
+    <path d="M102 84l20 13-20 13z" fill="#2a100b"/>
+    <rect x="28" y="172" width="98" height="10" rx="5" fill="#eaceaa" fill-opacity="0.7"/>
+    <rect x="28" y="190" width="62" height="8" rx="4" fill="#eaceaa" fill-opacity="0.35"/>
+    <rect x="28" y="216" width="74" height="94" rx="10" fill="url(#poster1)"/>
+    <rect x="112" y="216" width="74" height="94" rx="10" fill="url(#poster2)" fill-opacity="0.75"/>
+    <rect x="28" y="318" width="158" height="4" rx="2" fill="#eaceaa" fill-opacity="0.2"/>
+    <rect x="28" y="318" width="72" height="4" rx="2" fill="#d39858"/>
+    <rect x="82" y="16" width="56" height="8" rx="4" fill="#eaceaa" fill-opacity="0.2"/>
+    <rect x="76" y="350" width="68" height="24" rx="12" fill="none" stroke="#eaceaa" stroke-opacity="0.25" stroke-width="2"/>
+  </g>
+
+  <g transform="translate(804 468)">
+    <circle cx="18" cy="18" r="18" fill="#d39858" fill-opacity="0.15" stroke="#d39858" stroke-opacity="0.6" stroke-width="2"/>
+    <path d="M12 18l5 5 9-10" fill="none" stroke="#d39858" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="48" y="24" font-family="ui-monospace, SFMono-Regular, monospace" font-size="16" fill="#eaceaa" fill-opacity="0.7">STREAM · RANGE · CACHE</text>
+  </g>
+
+  <g transform="translate(64 360)" opacity="0.7">
+    <rect x="0" y="0" width="0" height="0"/>
+  </g>
+</svg>

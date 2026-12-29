@@ -27,7 +27,7 @@ export interface Project {
     title: string;
     description: string;
     github?: string;
-    live: string;
+    live?: string;
     img: ImageMetadata | string;
     tags: string[];
 }

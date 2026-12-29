@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" role="img" aria-label="Mini HomeLab Control">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2a100b"/>
+      <stop offset="0.55" stop-color="#34150f"/>
+      <stop offset="1" stop-color="#160806"/>
+    </linearGradient>
+    <linearGradient id="amber" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f1c28b"/>
+      <stop offset="1" stop-color="#d39858"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4b2117"/>
+      <stop offset="1" stop-color="#2b110c"/>
+    </linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" fill="none" stroke="#eaceaa" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <radialGradient id="glow" cx="0.78" cy="0.18" r="0.55">
+      <stop offset="0" stop-color="#d39858" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#d39858" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <rect width="1200" height="675" fill="url(#grid)"/>
+  <rect width="1200" height="675" fill="url(#glow)"/>
+
+  <g transform="translate(72 70)">
+    <rect x="0" y="0" width="38" height="8" rx="4" fill="#d39858"/>
+    <rect x="46" y="0" width="20" height="8" rx="4" fill="#85431e"/>
+    <text x="0" y="58" font-family="ui-sans-serif, system-ui, sans-serif" font-size="46" font-weight="800" fill="#eaceaa" letter-spacing="-1">MINI HOMELAB</text>
+    <text x="0" y="108" font-family="ui-sans-serif, system-ui, sans-serif" font-size="46" font-weight="800" fill="url(#amber)" letter-spacing="-1">CONTROL</text>
+    <text x="0" y="144" font-family="ui-monospace, SFMono-Regular, monospace" font-size="16" fill="#eaceaa" fill-opacity="0.65" letter-spacing="3">SELF-HOSTED FILE &amp; TERMINAL PLATFORM</text>
+  </g>
+
+  <g transform="translate(72 268)">
+    <rect x="0" y="0" width="490" height="320" rx="22" fill="url(#panel)" stroke="#eaceaa" stroke-opacity="0.18" stroke-width="2"/>
+    <rect x="24" y="24" width="78" height="10" rx="5" fill="#d39858" fill-opacity="0.85"/>
+    <rect x="112" y="24" width="34" height="10" rx="5" fill="#eaceaa" fill-opacity="0.25"/>
+    <circle cx="446" cy="29" r="5" fill="#d39858"/>
+    <circle cx="428" cy="29" r="5" fill="#eaceaa" fill-opacity="0.3"/>
+
+    <g fill="#eaceaa" fill-opacity="0.1" stroke="#eaceaa" stroke-opacity="0.25" stroke-width="2">
+      <rect x="24" y="62" width="136" height="106" rx="14"/>
+      <rect x="177" y="62" width="136" height="106" rx="14"/>
+      <rect x="330" y="62" width="136" height="106" rx="14"/>
+      <rect x="24" y="185" width="136" height="106" rx="14"/>
+      <rect x="177" y="185" width="136" height="106" rx="14"/>
+      <rect x="330" y="185" width="136" height="106" rx="14"/>
+    </g>
+    <g fill="#d39858">
+      <path d="M74 100h24l10 12h32a8 8 0 0 1 8 8v28a8 8 0 0 1-8 8H74a8 8 0 0 1-8-8v-40a8 8 0 0 1 8-8z"/>
+      <path d="M227 100h24l10 12h32a8 8 0 0 1 8 8v28a8 8 0 0 1-8 8h-66a8 8 0 0 1-8-8v-40a8 8 0 0 1 8-8z" fill-opacity="0.75"/>
+      <path d="M380 100h24l10 12h32a8 8 0 0 1 8 8v28a8 8 0 0 1-8 8h-66a8 8 0 0 1-8-8v-40a8 8 0 0 1 8-8z" fill-opacity="0.5"/>
+    </g>
+    <g fill="#eaceaa" fill-opacity="0.55">
+      <rect x="74" y="223" width="52" height="8" rx="4"/>
+      <rect x="74" y="239" width="32" height="8" rx="4" fill-opacity="0.35"/>
+      <rect x="227" y="223" width="52" height="8" rx="4"/>
+      <rect x="227" y="239" width="32" height="8" rx="4" fill-opacity="0.35"/>
+      <rect x="380" y="223" width="52" height="8" rx="4"/>
+      <rect x="380" y="239" width="32" height="8" rx="4" fill-opacity="0.35"/>
+    </g>
+    <g stroke="#d39858" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="80" y="112" width="34" height="34" rx="7" fill="#34150f" fill-opacity="0.65"/>
+      <path d="M89 121v-4a8 8 0 0 1 16 0v4"/>
+      <rect x="89" y="121" width="16" height="14" rx="3" fill="#d39858" stroke="none"/>
+    </g>
+  </g>
+
+  <g transform="translate(598 150)">
+    <rect x="0" y="0" width="530" height="250" rx="22" fill="#190907" stroke="#eaceaa" stroke-opacity="0.18" stroke-width="2"/>
+    <circle cx="28" cy="26" r="6" fill="#d39858"/>
+    <circle cx="50" cy="26" r="6" fill="#85431e"/>
+    <circle cx="72" cy="26" r="6" fill="#eaceaa" fill-opacity="0.3"/>
+    <text x="28" y="74" font-family="ui-monospace, SFMono-Regular, monospace" font-size="18" fill="#d39858">$ homelab --serve</text>
+    <text x="28" y="108" font-family="ui-monospace, SFMono-Regular, monospace" font-size="18" fill="#eaceaa" fill-opacity="0.75">backend: rust :: 8080</text>
+    <text x="28" y="138" font-family="ui-monospace, SFMono-Regular, monospace" font-size="18" fill="#eaceaa" fill-opacity="0.75">frontend: next.js :: ready</text>
+    <text x="28" y="168" font-family="ui-monospace, SFMono-Regular, monospace" font-size="18" fill="#eaceaa" fill-opacity="0.45">filesystem watcher · thumbnails · pty</text>
+    <rect x="28" y="194" width="360" height="10" rx="5" fill="#eaceaa" fill-opacity="0.1"/>
+    <rect x="28" y="194" width="236" height="10" rx="5" fill="url(#amber)"/>
+    <circle cx="440" cy="199" r="24" fill="#d39858" fill-opacity="0.15" stroke="#d39858" stroke-opacity="0.6" stroke-width="2"/>
+    <path d="M432 199l6 6 12-13" fill="none" stroke="#d39858" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <g transform="translate(598 430)">
+    <rect x="0" y="0" width="164" height="56" rx="28" fill="#d39858"/>
+    <text x="82" y="35" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="16" font-weight="800" fill="#2a100b" letter-spacing="1">RUST</text>
+    <rect x="180" y="0" width="176" height="56" rx="28" fill="none" stroke="#eaceaa" stroke-opacity="0.35" stroke-width="2"/>
+    <text x="268" y="35" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="16" font-weight="800" fill="#eaceaa" fill-opacity="0.8" letter-spacing="1">NEXT.JS</text>
+    <rect x="372" y="0" width="158" height="56" rx="28" fill="none" stroke="#eaceaa" stroke-opacity="0.35" stroke-width="2"/>
+    <text x="451" y="35" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="16" font-weight="800" fill="#eaceaa" fill-opacity="0.8" letter-spacing="1">TERMUX</text>
+  </g>
+
+  <g opacity="0.5" stroke="#d39858" stroke-width="2" fill="none">
+    <path d="M540 300h50"/>
+    <circle cx="590" cy="300" r="4" fill="#d39858"/>
+  </g>
+</svg>
