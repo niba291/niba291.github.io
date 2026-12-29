@@ -1,6 +1,6 @@
 export const site = {
-    title: "Nibaldo Chavez | Desarrollador Full Stack",
-    description: "Portafolio de Nibaldo Chavez, desarrollador full stack. Trayectoria profesional, proyectos destacados, certificaciones y habilidades técnicas.",
+    title: "Nibaldo Chavez | Software Engineer",
+    description: "Portafolio de Nibaldo Chavez, Software Engineer. Trayectoria profesional, proyectos destacados, certificaciones y habilidades técnicas.",
     name: "Nibaldo Chavez",
     role: "Software Engineer",
     username: "niba291",
