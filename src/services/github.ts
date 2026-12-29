@@ -10,13 +10,11 @@ export interface ContributionsResponse {
     contributions: GitHubContribution[];
 }
 
-const ENDPOINT = "https://github-contributions-api.jogruber.de/v4";
-
 export async function getContributions(
     username: string,
     opts: { signal?: AbortSignal } = {}
 ): Promise<ContributionsResponse> {
-    const url = `${ENDPOINT}/${username}?y=last`;
+    const url = `https://github.com/users/${username}/contributions`;
 
     try {
         const res = await fetch(url, { signal: opts.signal });
@@ -25,8 +23,7 @@ export async function getContributions(
             return emptyResponse();
         }
 
-        const data = (await res.json()) as { contributions?: unknown };
-        const contributions = sanitizeContributions(data.contributions);
+        const contributions = parseContributions(await res.text());
 
         return {
             total: contributions.reduce((sum, c) => sum + c.count, 0),
@@ -40,19 +37,28 @@ export async function getContributions(
     }
 }
 
-function sanitizeContributions(raw: unknown): GitHubContribution[] {
-    if (!Array.isArray(raw)) return [];
-    return raw.flatMap((entry) => {
-        if (entry === null || typeof entry !== "object") return [];
-        const item = entry as Record<string, unknown>;
-        const count = Number(item.count);
-        const level = Number(item.level);
-        return {
-            date: typeof item.date === "string" ? item.date : "",
-            count: Number.isFinite(count) && count > 0 ? count : 0,
+function parseContributions(html: string): GitHubContribution[] {
+    const counts = new Map<string, number>();
+    for (const match of html.matchAll(/<tool-tip[^>]*\bfor="([^"]+)"[^>]*>([^<]*)<\/tool-tip>/g)) {
+        const count = match[2].match(/([\d,]+)\s+contributions?/);
+        counts.set(match[1], count ? Number(count[1].replace(/,/g, "")) : 0);
+    }
+
+    const contributions: GitHubContribution[] = [];
+    for (const match of html.matchAll(/<td\b[^>]*>/g)) {
+        const tag = match[0];
+        const date = tag.match(/\bdata-date="(\d{4}-\d{2}-\d{2})"/)?.[1];
+        if (!date) continue;
+        const id = tag.match(/\bid="([^"]+)"/)?.[1];
+        const level = Number(tag.match(/\bdata-level="(\d)"/)?.[1]);
+        contributions.push({
+            date,
+            count: (id && counts.get(id)) || 0,
             level: Number.isFinite(level) ? Math.min(Math.max(level, 0), 4) : 0,
-        };
-    });
+        });
+    }
+
+    return contributions.sort((a, b) => a.date.localeCompare(b.date));
 }
 
 function emptyResponse(): ContributionsResponse {
